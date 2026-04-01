@@ -62,29 +62,36 @@
 
 //2
 // Створіть об'єкт "weather" з властивостями "temperature", "humidity", "windSpeed". Додайте до об'єкту метод, який повертає "true", якщо температура нижче 0 градусів Цельсія, та "false", якщо температура вище або рівна 0 градусів Цельсія. Температуру потрібно отримати з prompt(). Якщо метод повернув "true" вивести повідомлення “температура нижче 0 градусів Цельсія” і навпаки
-const weather = {
-  temperature: 30,
-  humidity: "30%",
-  windSpeed:" 20m/s",
-  temperatureTrueOrFalse(temperature){
-    if(temperature < 0){
-         console.log("температура нижче 0 градусів Цельсія");
-    return true
+// const weather = {
+//   temperature: 30,
+//   humidity: "30%",
+//   windSpeed:" 20m/s",
+//   temperatureTrueOrFalse(temperature){
+//     if(temperature < 0){
+//          console.log("температура нижче 0 градусів Цельсія");
+//     return true
    
-    } else if(temperature >= 0){
-        return false
-    }
-  }
-};
-const promptAboutWeather = Number(prompt("Введіть температуру"));
-console.log(weather.temperatureTrueOrFalse(promptAboutWeather))
+//     } else if(temperature >= 0){
+//         return false
+//     }
+//   }
+// };
+// const promptAboutWeather = Number(prompt("Введіть температуру"));
+// console.log(weather.temperatureTrueOrFalse(promptAboutWeather))
 //3
 // Створіть об’єкт "user", який буде мати властивості "name", "email", "password". Додайте метод "login", який буде перевіряти правильність введеного email та password. 
+const promptEmail = prompt("Введіть електрону пошту");
+const promptPassword = prompt("Введіть пароль від електроної пошти");
 const user = {
     name: "Konstantyn",
     email: "Bondarenko.Konstantyn2008@gmail.com",
     password: "12131415qaz",
-    login(email, password){
-        
+    login(promptEmail, promptPassword){
+
+        if(user.email === promptEmail && user.password === promptPassword){
+console.log(true)
+        } else{
+          console.log(false)
+        }
     }
 };
