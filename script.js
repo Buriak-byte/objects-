@@ -80,18 +80,41 @@
 // console.log(weather.temperatureTrueOrFalse(promptAboutWeather))
 //3
 // Створіть об’єкт "user", який буде мати властивості "name", "email", "password". Додайте метод "login", який буде перевіряти правильність введеного email та password. 
-const promptEmail = prompt("Введіть електрону пошту");
-const promptPassword = prompt("Введіть пароль від електроної пошти");
-const user = {
-    name: "Konstantyn",
-    email: "Bondarenko.Konstantyn2008@gmail.com",
-    password: "12131415qaz",
-    login(promptEmail, promptPassword){
+// const promptEmail = prompt("Введіть електрону пошту");
+// const promptPassword = prompt("Введіть пароль від електроної пошти");
+// const user = {
+//     name: "Konstantyn",
+//     email: "Bondarenko.Konstantyn2008@gmail.com",
+//     password: "12131415qaz",
+//     login(promptEmail, promptPassword){
 
-        if(user.email === promptEmail && user.password === promptPassword){
-console.log(true)
-        } else{
-          console.log(false)
-        }
-    }
-};
+//         if(user.email === promptEmail && user.password === promptPassword){
+// console.log("Все ок, проходьте")
+//         } else if (user.email !== promptEmail && user.password === promptPassword) {
+//           console.log("У вас неправильно введена електрона пошта")
+//         } else if(user.email === promptEmail && user.password !== promptPassword){
+// console.log("У вас неправильно введений пароль від електроної пошти")
+//         } else{
+// console.log("У вас неправильно введена електрона пошта і пароль від електроної пошти")
+//         }
+//     }
+// };
+
+
+//4
+// Створіть об'єкт "movie" з властивостями "title", "director", "year", "rating". Додайте до об'єкту метод, який повертає "true", якщо рейтинг фільму вище 8, та "false", якщо рейтинг фільму 8 або нижче. Вивести значення властивостей в консоль. 
+// const ratingOfFilm = 9;
+// const movie = {
+//   title: "Людина павук",
+//   director: "Сем Реймі",
+//   year: 2002,
+//   rating: 9,
+//   ratingTrueOrFalse(){
+// if(this.rating > 8){
+//   return true
+// } else if(this.rating <= 8){
+//   return false
+// }
+//   }
+// }
+// console.log(movie.ratingTrueOrFalse())
